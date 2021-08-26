@@ -2,3 +2,4 @@ Welcome to the LoggedOut wiki! LoggedOut wiki is a LinkedIn clone.
 
 # LoggedOut Design Documents
 * [MVP List](https://github.com/qmullaney/LoggedOut/wiki/MVP-List)
+* [Database Schema](https://github.com/qmullaney/LoggedOut/wiki/Database-Schema)
