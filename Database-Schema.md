@@ -71,4 +71,5 @@
 
 * indexed on `liker_id` and [`:likeable_type`, `:likeable_id`, `:liker_id`], unique: true
 * `liker_id` referes to `users`
-* `likeable_id` refers to 
+* `likeable_id` refers to either `comments` or `posts`
+* `likeable_type` will have "post" or "comment", because it is a polymorphic association and either thing can be liked
