@@ -10,3 +10,13 @@
 * `POST` `api/users/` - creates new user
 * `DELETE` `api/users/:id` - deletes user
 * `PATCH` `api/users/:id` - edits user
+## `connections`
+* `POST` `api/connections/user_id` - creates connection with current user and user_id
+* `DELETE` `api/connections/user_id` - removes connection with current user and user_id
+## `comments`
+* `POST` `api/comments/` - create comment under a post
+* `PATCH` `api/comments/:id` - edit a certain comment
+* `DELETE` `api/comments/:id` - remove comment
+## `likes`
+* `POST` `api/like` - create like association 
+* `DELETE` `api/like/:id` - unlike 
