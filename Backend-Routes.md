@@ -20,3 +20,7 @@
 ## `likes`
 * `POST` `api/like` - create like association 
 * `DELETE` `api/like/:id` - unlike 
+
+***
+
+certain `GET`s will be implemented on the state only, and do not need to access the database
