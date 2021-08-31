@@ -1,3 +1,5 @@
+# HTML Routes
+* `GET` `/` - `StaticPagesController#root`
 # API Routes
 ## `session`
 * `POST` `api/session` - log in 
