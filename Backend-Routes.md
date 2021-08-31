@@ -23,7 +23,8 @@
 * `PATCH` `api/comments/:id` - edit a certain comment
 * `DELETE` `api/comments/:id` - remove comment
 ## `likes`
-* `POST` `api/like` - create like association 
+* `POST` `api/posts/:id/like` - create like association with posts
+* `POST` `api/comments/:id/like` - create like association with comments
 * `DELETE` `api/like/:id` - unlike 
 
 ***
