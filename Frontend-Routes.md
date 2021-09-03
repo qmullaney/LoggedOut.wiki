@@ -19,7 +19,7 @@
   * `CommentIndex
 
 ## Logged in or out 
-* `/${username}/`
+* `/:username/`
   * `AboutComponent`
   * `ActivityIndex`
     * `ActivityItem`
