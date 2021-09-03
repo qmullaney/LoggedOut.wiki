@@ -19,7 +19,7 @@
   * `CommentIndex
 
 ## Logged in or out 
-* `/:username/`
+* `/:username/` - profile show component 
   * `AboutComponent`
   * `ActivityIndex`
     * `ActivityItem`
@@ -27,6 +27,7 @@
     * `PostItem`
   * `FollowSuggestions`
 
-Modules
+
+### Modules
 `PostForm` - available on `/feed/`
 `SearchForm' - available when logged in and out
