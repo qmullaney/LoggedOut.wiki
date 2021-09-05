@@ -5,6 +5,9 @@
     postFormModal: false,
     profileModal: false   
  },    
+ session: {
+    id: null
+ },
  errors: {    
     sessionErrors: ["Wrong credentials"],     
     newUserError: ["Password too short"],   
